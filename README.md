@@ -24,7 +24,7 @@ motto   : "Understand the system. Build the tools."
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/bayu121154/lybpulse-release/main/lyb.png" width="110" alt="LybPulse" />
+<img src="https://raw.githubusercontent.com/bayu121154/lybpulse-release/main/LYB.png" width="110" alt="LybPulse" />
 
 ### LybPulse
 
